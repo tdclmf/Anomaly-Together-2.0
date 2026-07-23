@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+# Keep documentation
+!.gitignore
+!README.md
+!LICENSE
+!CHANGELOG.md
+
+# Keep gamedata
+!gamedata/
+!gamedata/**
